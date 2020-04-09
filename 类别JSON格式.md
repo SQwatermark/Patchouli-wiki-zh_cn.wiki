@@ -8,11 +8,11 @@
 
 * **description**（字符串，_必需_）
 
-类别的简介。它会显示在类别的主页面，可以被[添加样式](https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)。
+类别的简介。它会显示在类别的主页面，可以被[添加样式](文本样式101)。
 
 * **icon**（字符串，_必需_）
 
-这个类别的图标。如果你想用一个物品作为图标，可以填写一个 [ItemStack 字符串](https://github.com/Vazkii/Patchouli/wiki/ItemStack-String-Format)，也可以填写一个指向正方形图片的资源路径。如果你想要使用一个资源路径，确保图片的后缀为 .png。
+这个类别的图标。如果你想用一个物品作为图标，可以填写一个 [ItemStack 字符串](ItemStack字符串格式)，也可以填写一个指向正方形图片的资源路径。如果你想要使用一个资源路径，确保图片的后缀为 .png。
 
 * **parent**（字符串）  
 
@@ -20,7 +20,7 @@
 
 * **flag**（字符串）  
 
-一个用于判定类别是否存在的配置标记表达式（config flag expression）。阅读 [使用配置标记](https://github.com/Vazkii/Patchouli/wiki/Using-Config-Flags) 获取更多有关信息。
+一个用于判定类别是否存在的配置标记表达式（config flag expression）。阅读[使用配置标记](使用配置标记)获取更多有关信息。
 
 * **sortnum**（字符串）  
 
@@ -29,4 +29,3 @@
 * **secret**（布尔值）
 
 默认为 false。将其设置为 true 使其成为一个隐藏分类。隐藏分类在被锁定时不会显示一个锁定图标，而是直到解锁前什么都不显示。
-
