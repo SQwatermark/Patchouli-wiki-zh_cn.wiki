@@ -6,13 +6,13 @@
 
 * **landing_text**（字符串，_必需_）
 
-将会显示在图书的扉页上的文本。可以[使用格式](https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)。对于模组作者来说，可以是一个本地化键。
+将会显示在图书的扉页上的文本。可以[使用样式](文本样式101)。对于模组作者来说，可以是一个本地化键。
 
 * **advancement_namespaces**（字符串数组）
 
 **在 Patchouli 1.15.2-1.2-28 版本中，这个字段没用了，任何进度都可以用于锁定内容。**
 
-用于锁定章节的进度的命名空间。任何要使用的命名空间都应该在这里声明，使帕秋莉知道去跟踪并监听它们来解锁书籍内容。例如，如果你在一个章节中使用了 "yourmod:cooladvancement"，你需要在这个数组中添加 "yourmod"。查阅 [用进度锁定内容](https://github.com/Vazkii/Patchouli/wiki/Locking-Content-with-Advancements) 来获取更多有关信息。
+用于锁定章节的进度的命名空间。任何要使用的命名空间都应该在这里声明，使帕秋莉知道去跟踪并监听它们来解锁书籍内容。例如，如果你在一个章节中使用了 "yourmod:cooladvancement"，你需要在这个数组中添加 "yourmod"。查阅[用进度锁定内容](用进度锁定内容)来获取更多有关信息。
 
 不允许向数组中添加 "minecraft"，这是为了防止不必要的大量数据传输。
 
@@ -92,7 +92,7 @@
 
 * **index_icon**（字符串）
 
-图书的总目录显示的图标。如果你想用一个物品作为图标，可以填写一个 [ItemStack 字符串](https://github.com/Vazkii/Patchouli/wiki/ItemStack-String-Format)，也可以填写一个指向正方形图片的资源路径。如果你想要使用一个资源路径，确保图片的后缀为 .png。这一项是可选的，如果你不想要设置此项，默认值为这本书的图标（这也是推荐值）。
+图书的总目录显示的图标。如果你想用一个物品作为图标，可以填写一个 [ItemStack 字符串](ItemStack字符串格式)，也可以填写一个指向正方形图片的资源路径。如果你想要使用一个资源路径，确保图片的后缀为 .png。这一项是可选的，如果你不想要设置此项，默认值为这本书的图标（这也是推荐值）。
 
 * **show_progress**（布尔值）
 
@@ -134,7 +134,7 @@
 
 * **custom_book_item**（字符串）
 
-这是接着上一个键的，如果你确实有一个自定义的书籍物品，在这里设置。需要填写一个 [ItemStack 字符串](https://github.com/Vazkii/Patchouli/wiki/ItemStack-String-Format)。
+这是接着上一个键的，如果你确实有一个自定义的书籍物品，在这里设置。需要填写一个 [ItemStack 字符串](ItemStack字符串格式)。
 
 * **show_toasts**（布尔值）
 
@@ -150,11 +150,11 @@
 
 * **macros**（对象）
 
-这本书应该使用的格式宏（formatting macros）。阅读 [文本格式 101](https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101) 获取更多有关信息。
+这本书应该使用的格式宏（formatting macros）。阅读[文本样式 101](文本样式101)获取更多有关信息。
 
 ### 拓展键
 
-在 [拓展其他图书](https://github.com/Vazkii/Patchouli/wiki/Extending-other-Books/) 中还有一些和拓展图书有关的附加的键。
+在[拓展其他书籍](拓展其他书籍)中还有一些和拓展图书有关的附加的键。
 
 ### 译者注：
 
