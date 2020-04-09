@@ -12,7 +12,7 @@
 
 * **icon**（字符串，_必需_）
 
-章节的图标。如果你想要一个物品作为图标，这可以是一个 [ItemStack 字符串](https://github.com/Vazkii/Patchouli/wiki/ItemStack-String-Format)，也可以是一个指向方块材质的资源路径。如果你想要使用资源路径，确保以 .png 结尾。
+章节的图标。如果你想要一个物品作为图标，这可以是一个[ItemStack 字符串](ItemStack字符串格式)，也可以是一个指向方块材质的资源路径。如果你想要使用资源路径，确保以 .png 结尾。
 
 * **pages**（对象数组，_必需_）
 
@@ -32,15 +32,15 @@
 ]
 ```
 
-阅读 [默认页面类型](https://github.com/Vazkii/Patchouli/wiki/Default-Page-Types) 了解 Patchouli 提供的页面类型以及其需要的数据，或者阅读 [使用模板](https://github.com/Vazkii/Patchouli/wiki/Using-Templates) 如何创建自己的页面类型。
+阅读[默认页面类型](默认页面类型)了解 Patchouli 提供的页面类型以及其需要的数据，或者阅读[使用模板](使用模板)如何创建自己的页面类型。
 
 * **advancement**（字符串）
 
-你想要用于锁定这个章节的进度（advancement）的名字。阅读 [用进度锁定内容](https://github.com/Vazkii/Patchouli/wiki/Locking-Content-with-Advancements) 获取更多关于锁定内容的信息。
+你想要用于锁定这个章节的进度（advancement）的名字。阅读[用进度锁定内容](用进度锁定内容)获取更多关于锁定内容的信息。
 
 * **flag**（字符串）
 
-一个用于判定章节是否存在的配置标记表达式（config flag expression）。阅读 [使用配置标记](https://github.com/Vazkii/Patchouli/wiki/Using-Config-Flags) 获取更多有关信息。
+一个用于判定章节是否存在的配置标记表达式（config flag expression）。阅读[使用配置标记](使用配置标记)获取更多有关信息。
 
 * **priority**（布尔值）
 
