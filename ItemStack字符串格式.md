@@ -1,4 +1,4 @@
-在书中的多个地方，你会看到用 "ItemStack Strings" 填写的值。简而言之，一个 ItemStack String 是可以在游戏中解析成一个 itemstack 实例的文本。这个页面概括了它们的格式。
+在手册中的多个地方，你会看到用 "ItemStack Strings" 填写的值。简而言之，一个 ItemStack String 是可以在游戏中解析成一个 itemstack 实例的文本。这个页面概括了它们的格式。
 
 ## 格式 
 
