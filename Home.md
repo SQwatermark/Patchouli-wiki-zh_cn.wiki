@@ -1,4 +1,4 @@
-欢迎使用 **Patchouli（帕秋莉手册）**，一个致力于为模组作者和整合包作者提供高质量数据驱动文档的模组。像是在喊口号，不是吗？
+欢迎使用 **Patchouli（帕秋莉手册）**，一个致力于为模组作者和整合包作者提供高质量数据驱动文档的模组。满嘴的口号，不是吗？
 
 ![Front page of a Patchouli demo book](https://i.imgur.com/yIwTTRr.png)
 
