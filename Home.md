@@ -10,6 +10,8 @@
 * [默认页面类型](默认页面类型)
 * [文本样式 101](文本样式101)
 
-下面是这个仓库（repository）中你可能感兴趣的一些重要内容：
+更深入的内容：
+* 使用了模组几乎所有功能的测试手册（1.12版本，由by @WhisperFire26制作）：[这里](https://github.com/Vazkii/Patchouli/files/4685191/Patchouli.1.12.2.testbook.zip)
+* 使用了模组几乎所有功能的测试手册（1.15版本，由by @WhisperFire26制作）：[这里](https://github.com/Vazkii/Patchouli/files/4691281/Patchouli.1.15.2.testbook.zip)
 * [手册示例](https://github.com/Vazkii/Patchouli/tree/master/src/main/resources/data/patchouli/patchouli_books)
 * [给模组作者的 API](https://github.com/Vazkii/Patchouli/tree/master/src/main/java/vazkii/patchouli/api)
